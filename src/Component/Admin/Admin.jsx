@@ -58,21 +58,21 @@ import StaffPerformanceReport from "../Reports/NewReport/StaffPerformanceReport"
 
 // --- NAV ITEMS ---
 const NAV_ITEMS = [
-  // {
-  //   key: "trialBalance",
-  //   label: "Trail Balance",
-  //   icon: <MdEdit />,
-  //   children: [
-  //     { key: "actualExpences", label: "Actual Expenses", icon: <MdPerson /> },
-  //     { key: "officeRentPrepaid", label: "OfficeRentPrepaid", icon: <MdPeople /> },
-  //     { key: "trialBalance", label: "TrialBalance", icon: <MdPeople /> },
-  //     { key: "BranchForm", label: "BranchForm", icon: <MdPeople /> },
-  //     { key: "UserForm", label: "UserForm", icon: <MdPeople /> },
-  //     { key: "CompaniesForm", label: "CompaniesForm", icon: <MdPeople /> },
-  //     { key: "LegacyStaffRepair", label: "LegacyStaffRepair", icon: <MdPeople /> },
-  //     { key: "CeoForm", label: "CeoForm", icon: <MdPeople /> },
-  //   ],
-  // },
+  {
+    key: "trialBalance",
+    label: "Trail Balance",
+    icon: <MdEdit />,
+    children: [
+      { key: "actualExpences", label: "Actual Expenses", icon: <MdPerson /> },
+      { key: "officeRentPrepaid", label: "OfficeRentPrepaid", icon: <MdPeople /> },
+      { key: "trialBalance", label: "TrialBalance", icon: <MdPeople /> },
+      { key: "BranchForm", label: "BranchForm", icon: <MdPeople /> },
+      { key: "UserForm", label: "UserForm", icon: <MdPeople /> },
+      { key: "CompaniesForm", label: "CompaniesForm", icon: <MdPeople /> },
+      { key: "LegacyStaffRepair", label: "LegacyStaffRepair", icon: <MdPeople /> },
+      { key: "CeoForm", label: "CeoForm", icon: <MdPeople /> },
+    ],
+  },
   {
     key: "forms",
     label: "Forms",
@@ -120,27 +120,27 @@ const NAV_ITEMS = [
         label: "Portfolio Transactoin",
         icon: <MdDescription />,
         children: [
-          // { key: "generalportfolio", label: "General Portfolio", icon: <MdBarChart /> },
+          { key: "generalportfolio", label: "Disbusment Portfolio", icon: <MdBarChart /> },
           // { key: "staffportfolio", label: "Staff Repayment Portfolio", icon: <MdFormatListBulleted /> },
-          // { key: "groupReportTransactionGPT", label: "GroupReport", icon: <MdFormatListBulleted /> },
+          { key: "groupReportTransactionGPT", label: "Disbusment GroupReport", icon: <MdFormatListBulleted /> },
           { key: "GeneralPortfolio", label: "General Portfolio", icon: <MdPeople /> },
           { key: "ClientPortfolio", label: "Client Portfolio", icon: <MdPeople /> },
           { key: "StaffPortfolio", label: "Staff Portfolio", icon: <MdPeople /> },
           { key: "ClientLoanBreakdown", label: "ClientLoanBreakdown", icon: <MdRemoveCircle /> },
         ],
       },
-      // {
-      //   key: "loanReports",
-      //   label: "Loan Reports",
-      //   icon: <MdAssignment />,
-      //   children: [
-      //     { key: "overdueLoans", label: "Overdue Loans", icon: <MdWarning /> },
-      //     // { key: "disbursedLoans", label: "Disbursed Loans", icon: <MdCheckCircle /> },
-      //     // { key: "outstandingBalances", label: "Outstanding Balances", icon: <MdRemoveCircle /> },
-      //     // { key: "fullypaid", label: "Fully Paid", icon: <MdRemoveCircle /> },
-      //     // { key: "paymentdetails", label: "Payment Details", icon: <MdRemoveCircle /> },
-      //   ],
-      // },
+      {
+        key: "loanReports",
+        label: "Loan Reports",
+        icon: <MdAssignment />,
+        children: [
+          { key: "overdueLoans", label: "Overdue Loans", icon: <MdWarning /> },
+          // { key: "disbursedLoans", label: "Disbursed Loans", icon: <MdCheckCircle /> },
+          // { key: "outstandingBalances", label: "Outstanding Balances", icon: <MdRemoveCircle /> },
+          { key: "fullypaid", label: "Fully Paid", icon: <MdRemoveCircle /> },
+          { key: "paymentdetails", label: "Payment Details", icon: <MdRemoveCircle /> },
+        ],
+      },
       // {
       //   key: "paymentReports",
       //   label: "Payments Reports",
@@ -152,15 +152,15 @@ const NAV_ITEMS = [
       //     { key: "PaymentTrackingReport", label: "PaymentTracking", icon: <MdRemoveCircle /> },
       //   ],
       // },
-      // {
-      //   key: "staffReports",
-      //   label: "staff Reports",
-      //   icon: <MdAssignment />,
-      //   children: [
-      //     { key: "StaffReport", label: "Staff Report", icon: <MdRemoveCircle /> },
-      //     { key: "StaffPerformanceReport", label: "StaffPerformance Reort", icon: <MdRemoveCircle /> },
-      //   ],
-      // },
+      {
+        key: "staffReports",
+        label: "staff Reports",
+        icon: <MdAssignment />,
+        children: [
+          { key: "StaffReport", label: "Staff Report", icon: <MdRemoveCircle /> },
+          { key: "StaffPerformanceReport", label: "StaffPerformance Reort", icon: <MdRemoveCircle /> },
+        ],
+      },
       // {
       //   key: "systemReports",
       //   label: "System Reports",
